@@ -27,7 +27,7 @@ export default function Contact() {
                   <p className="text-on-surface-variant text-base leading-relaxed">
                     Calle 80 #15-20, Zona Premium
                     <br />
-                    Bogotá, Colombia
+                    San Carlos, Córdoba
                   </p>
                 </div>
               </div>
@@ -73,7 +73,7 @@ export default function Contact() {
                     <Map className="text-primary w-8 h-8" />
                   </div>
                   <p className="font-mono text-xs uppercase tracking-[0.3em] text-on-surface-variant">
-                    Bogotá, Colombia
+                    San Carlos, Córdoba
                   </p>
                 </div>
               </div>
