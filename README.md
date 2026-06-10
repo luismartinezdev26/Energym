@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Energym 💪
 
-## Getting Started
+Energym es una landing page moderna para un gimnasio, diseñada para mostrar servicios, planes y motivar a los usuarios a unirse al entrenamiento. El proyecto está enfocado en diseño atractivo, rendimiento y experiencia de usuario.
 
-First, run the development server:
+## 🚀 Características
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+* Diseño moderno y responsive
+* Secciones informativas (servicios, planes, contacto)
+* UI optimizada para conversión
+* Animaciones suaves
+* Enfoque en motivación fitness y entrenamiento
+
+## 🛠️ Tecnologías utilizadas
+
+* HTML5
+* CSS3 / Tailwind (si lo usas, ajusta aquí)
+* JavaScript
+* (Opcional: React / Next.js si aplica)
+
+## 📸 Vista previa
+
+Agrega aquí una imagen o link del proyecto desplegado:
+
+```
+https://tu-proyecto.vercel.app
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Instalación
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Clona el repositorio:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/luismartinezdev26/Energym.git
+```
 
-## Learn More
+Entra al proyecto:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+cd Energym
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Abre el archivo `index.html` o ejecuta el proyecto si usa framework.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Deploy
 
-## Deploy on Vercel
+Puedes desplegarlo fácilmente en:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Vercel
+* Netlify
+* GitHub Pages
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📌 Próximas mejoras
+
+* Sistema de registro de usuarios
+* Integración con base de datos
+* Panel administrativo
+* Mejoras en animaciones y rendimiento
+
+## 👨‍💻 Autor
+
+Luis Martinez
+GitHub: [luismartinezdev26](https://github.com/luismartinezdev26)
+
+---
+
+Si te gustó el proyecto, dale ⭐ al repo.
